@@ -44,3 +44,11 @@ To install any version of Unity and manage your projects, you must first have Un
 2. Choose the desired components and modules you want to install along with Unity. You can just leave everything blank.
 3. Click the "Install" button and wait until the installation is completed.
 4. Once the installation is complete, Unity Hub will display the installed version under the "Installs" tab.
+
+### Step 3: Create your first project in Unity
+1. Open Unity Hub.
+2. Click the "Projects" tab on the left sidebar.
+3. Click the "New Project" button. If you want to create a realistic robotics simulation, we recommend that you choose the "3D (HDRP)" template.
+![unity_create_project](https://github.com/Brazilian-Institute-of-Robotics/unity_simulation_workshop/assets/92341302/2d9c02dd-31af-4ecd-8853-aec5d91f4131)
+Congratulations! You have successfully installed Unity on Windows or Linux operating system and created your first project. You can now start creating amazing simulations and applications using the Unity game development engine.
+
