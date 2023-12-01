@@ -1,4 +1,4 @@
-# Installing ROS2 Humble 
+# Installing ROS 
 This tutorial will guide you through the process of installing ROS2 Humble on the Linux operating system (Ubuntu 22). ROS (Robot Operating System) is an open source framework that helps developers build and reuse code across robotic applications.
 
 ### Step 1: Install Setup Sources 
